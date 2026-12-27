@@ -1,5 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10182E,55:252451,100:0E6369&amp;height=210&amp;section=header&amp;text=Keerthan%20T&amp;fontSize=62&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Full-stack%20developer%20%20%7C%20%20Robotics%20%26%20AI&amp;descSize=22&amp;descAlignY=58&amp;descColor=BFFBF0" alt="Keerthan T — Full-stack developer | Robotics and AI" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10182E,55:252451,100:0E6369&amp;height=210&amp;section=header&amp;text=Keerthan%20T&amp;fontSize=62&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Full-stack%20developer%20%7C%20Robotics%20and%20AI&amp;descSize=22&amp;descAlignY=58&amp;descColor=BFFBF0"
+    width="100%"
+    alt="Keerthan T — Full-stack developer | Robotics and AI"
+  />
 </p>
 
 <p align="center">
